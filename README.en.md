@@ -28,7 +28,7 @@ mingw32-make test
 
 Enter a free edge number or `q` to quit. Use `--second` to play second or `--self-play` to watch two engine players. Capturing a box retains the turn. The first side to 13 boxes wins.
 
-To build just the engine, run `g++ -std=gnu++17 -O2 -pthread src/main.cpp -o dots`.
+To build just the engine, run `g++ -std=gnu++17 -O2 -mpopcnt -pthread src/main.cpp -o dots`.
 
 ## Engine interface
 

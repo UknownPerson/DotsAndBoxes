@@ -14,7 +14,7 @@ all: $(TARGET)
 
 $(TARGET): src/main.cpp $(HEADERS)
 	$(PYTHON) -c "from pathlib import Path; Path('build').mkdir(exist_ok=True)"
-	$(CXX) -std=gnu++17 $(CPPFLAGS) $(CXXFLAGS) -pthread $< -o $@ $(LDFLAGS)
+	$(CXX) -std=gnu++17 $(CPPFLAGS) $(CXXFLAGS) -mpopcnt -pthread $< -o $@ $(LDFLAGS)
 
 test: $(TARGET)
 	$(PYTHON) -m unittest discover -s tests -v

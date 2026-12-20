@@ -31,7 +31,7 @@ mingw32-make test
 只需要引擎时，可在仓库根目录直接编译。
 
 ```sh
-g++ -std=gnu++17 -O2 -pthread src/main.cpp -o dots
+g++ -std=gnu++17 -O2 -mpopcnt -pthread src/main.cpp -o dots
 ```
 
 ## 让程序分析一手棋

@@ -1,6 +1,5 @@
 // Competition profile v36c. Keep the feature flags before the header-only engine.
 #pragma GCC optimize("O3", "fp-contract=off")
-#pragma GCC target("popcnt")
 #define CLET_FAST_GELU
 #define PENCIL_ATTENTION_SIMD_EXP
 #define PENCIL_WORKERS 1
